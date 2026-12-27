@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "file": "Tools-1.7.apk",
-  "size": 74156739,
-  "sha256": "55eb82d0912aa25215ace4023b150c30c6129d62744a17168718bce55d0a54b7",
-  "notes": "New: QR and barcodes (scan, make, history, starred), text from photo, and units and currencies with history and advice. Dark mode can be set in the QR settings."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "file": "Tools-1.8.apk",
+  "size": 76188854,
+  "sha256": "fa4dae193be7db6766c3717ea650cca183227528f08384735dbee828c6b5fe1e",
+  "notes": "New: web apps with their own tile, MQTT viewer, JSON and YAML checker with converters, API tester and warranties. The worksheet pastes from CalcTape and can be edited as text. Tools keep showing what failed until you close it. Search on the home screen."
 }
