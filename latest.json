@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "file": "Tools-1.2.apk",
-  "size": 27240779,
-  "sha256": "c9abe9a962ba39ccdd52eb356f5e22427240cb456c27793415145f1879464cde",
-  "notes": "New: calculator, paper worksheet and birthdays. The home screen now shows the tools as blocks."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "file": "Tools-1.3.apk",
+  "size": 27787637,
+  "sha256": "93f923a06a92cfba9915a4fbf599b2fd0c2cf4ced9015f7c8e23630f72cca161",
+  "notes": "New: Wi-Fi analyzer with advice for Wi-Fi, Zigbee and Z-Wave, network tools (ping, traceroute, ports, whois, DNS, speed, website, devices) and Wake on LAN. Fixed: the √ key crashed the calculator on Android 10 to 12."
 }
