@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "file": "Tools-1.1.apk",
-  "size": 26913151,
-  "sha256": "4c24bc461c474b437022deecc9a668da09bd7c2e992b84250ec118f31b0097c5",
-  "notes": "The app now finds new versions by itself and offers to install them."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "file": "Tools-1.2.apk",
+  "size": 27240779,
+  "sha256": "c9abe9a962ba39ccdd52eb356f5e22427240cb456c27793415145f1879464cde",
+  "notes": "New: calculator, paper worksheet and birthdays. The home screen now shows the tools as blocks."
 }
