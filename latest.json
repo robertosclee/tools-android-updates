@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "file": "Tools-1.9.apk",
-  "size": 76384834,
-  "sha256": "dd5f9f69930329051908aba9dcb5b9f7f90307d5bdd18e2e7b0cdb82af9c4f45",
-  "notes": "New: a rain tool that weighs up to 14 radars and weather services of several countries and shows the sum. Birthday notifications: tap the bell in Birthdays."
+  "versionCode": 11,
+  "versionName": "2.0",
+  "file": "Tools-2.0.apk",
+  "size": 77008516,
+  "sha256": "66afb900bfcddd3e2d44dd09fdec881ef9c630f3b551bf425eac1f47f7ce92b6",
+  "notes": "New: Wi-Fi heatmap, Bluetooth radar, sound spectrum, vibration meter, object counter, motion camera for Home Assistant, color picker and plane spotter."
 }
