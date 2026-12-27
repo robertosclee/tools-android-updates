@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "file": "Tools-1.8.apk",
-  "size": 76188854,
-  "sha256": "fa4dae193be7db6766c3717ea650cca183227528f08384735dbee828c6b5fe1e",
-  "notes": "New: web apps with their own tile, MQTT viewer, JSON and YAML checker with converters, API tester and warranties. The worksheet pastes from CalcTape and can be edited as text. Tools keep showing what failed until you close it. Search on the home screen."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "file": "Tools-1.9.apk",
+  "size": 76384834,
+  "sha256": "dd5f9f69930329051908aba9dcb5b9f7f90307d5bdd18e2e7b0cdb82af9c4f45",
+  "notes": "New: a rain tool that weighs up to 14 radars and weather services of several countries and shows the sum. Birthday notifications: tap the bell in Birthdays."
 }
