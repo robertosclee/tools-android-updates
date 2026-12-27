@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "file": "Tools-1.6.apk",
-  "size": 62974543,
-  "sha256": "c59ce4a9836709044a58f5b2f67d553bc365b09d7e057d07e315b80db9b84888",
-  "notes": "New: timelapse. Film for hours, also with the screen off, and make a short video of it. Or make one from photos you already have."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "file": "Tools-1.7.apk",
+  "size": 74156739,
+  "sha256": "55eb82d0912aa25215ace4023b150c30c6129d62744a17168718bce55d0a54b7",
+  "notes": "New: QR and barcodes (scan, make, history, starred), text from photo, and units and currencies with history and advice. Dark mode can be set in the QR settings."
 }
