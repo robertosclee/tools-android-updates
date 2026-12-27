@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "file": "Tools-1.5.apk",
-  "size": 62818632,
-  "sha256": "205874aea0569a33566d44ef3cc8692fbf10a8707c1f371c8c3a8e7403de8052",
-  "notes": "New: photo scanner that straightens printed photos and removes reflections. Better: the speed test on fast connections."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "file": "Tools-1.6.apk",
+  "size": 62974543,
+  "sha256": "c59ce4a9836709044a58f5b2f67d553bc365b09d7e057d07e315b80db9b84888",
+  "notes": "New: timelapse. Film for hours, also with the screen off, and make a short video of it. Or make one from photos you already have."
 }
