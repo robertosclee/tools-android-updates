@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "file": "Tools-1.4.apk",
-  "size": 44551147,
-  "sha256": "5e6405ffc74c847c578aed9b0df1626da010a6ee687254b1c6a2306d628c4c4e",
-  "notes": "New: voice recorder that also records with the screen off and turns Dutch and English into text, and private documents: encrypted scans that you can share with parts blacked out."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "file": "Tools-1.5.apk",
+  "size": 62818632,
+  "sha256": "205874aea0569a33566d44ef3cc8692fbf10a8707c1f371c8c3a8e7403de8052",
+  "notes": "New: photo scanner that straightens printed photos and removes reflections. Better: the speed test on fast connections."
 }
