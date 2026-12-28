@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "file": "Tools-2.2.apk",
-  "size": 77527321,
-  "sha256": "dbef3e7cc6651322e963c4e5df31c3abc8402bd3ae916a56ebf85db5df247dde",
-  "notes": "Heartbeat with camera, chest or sound, and all of IT-Tools offline."
+  "versionCode": 14,
+  "versionName": "2.3",
+  "file": "Tools-2.3.apk",
+  "size": 77684632,
+  "sha256": "ee17b0f144a1a80110727544a28608a0c3028b307cce96a9c2064a36b9570268",
+  "notes": "Amsterdam metro: a map with the next departures, live and planned."
 }
