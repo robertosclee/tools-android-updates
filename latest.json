@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "file": "Tools-2.8.apk",
-  "size": 89866325,
-  "sha256": "b82b80aa0ea82ae92c27b5e0f647d215e07bb6a6c72356057b2d123e44af86ed",
-  "notes": "Home screen by category with favorites. Worksheet settings: backgrounds with your own photo, sizes, how amounts look, memory keys and more."
+  "versionCode": 20,
+  "versionName": "2.9",
+  "file": "Tools-2.9.apk",
+  "size": 96256205,
+  "sha256": "7fa530907f8a173574d703d047372800b94007fd82237c0f4eb5455b4523d4fb",
+  "notes": "Two-factor codes and passwords, with import from 2FAS, 2FAS Pass, Bitwarden and others, and autofill"
 }
