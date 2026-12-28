@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "file": "Tools-3.4.apk",
-  "size": 99619521,
-  "sha256": "65f356c9a4295ab7d99a9608431283aad366ce0ed875d16552279fc99dc49929",
-  "notes": "Two-factor codes: drag them in your own order, and favorites open first. Backup: tick Everything, and keep one file up to date in Google Drive by itself."
+  "versionCode": 26,
+  "versionName": "3.5",
+  "file": "Tools-3.5.apk",
+  "size": 99789053,
+  "sha256": "bcbcf4e25c21a6ce5bb916b9503f19aaec342866d79d92e2782c557e700532f2",
+  "notes": "The calendar has a calm new look: a Today page, a month with dots, an agenda with filters, a quick look at another month, and days until."
 }
