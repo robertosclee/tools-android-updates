@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
-  "file": "Tools-4.3.apk",
-  "size": 102134126,
-  "sha256": "d65ce44c78b891ee342da7678f0849e1f3e0c73395624f019aeedd2c977fc536",
-  "notes": "Separate encrypted backups for your passwords, your two-factor codes, and the rest, each in its own place and with its own password"
+  "versionCode": 35,
+  "versionName": "4.4",
+  "file": "Tools-4.4.apk",
+  "size": 102146570,
+  "sha256": "6b1f778927a85d755f42ea3fbfbf51e7082b92d32a4da842aeaa973b90a8e5a5",
+  "notes": "Finds a calendar that you just made in Google Calendar, shows which calendars are on this phone, and turns on the sync of the one you choose"
 }
