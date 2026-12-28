@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "4.10",
-  "file": "Tools-4.10.apk",
-  "size": 61217938,
-  "sha256": "ba3458fc5b381e6eabdcf4624d7af94fd8da3e6b6287363bbe49bf25738a6fb8",
-  "notes": "Calendar: every tile on Today opens a white card, it opens in Hours, days of the week in Year, sport icons, no Off on days without a shift, and text that Photo2Calendar added can be removed (in the settings)."
+  "versionCode": 42,
+  "versionName": "4.11",
+  "file": "Tools-4.11.apk",
+  "size": 61244662,
+  "sha256": "b8b6098bd9753793abf2dc96a3bee8a16c9ad2425e891fe0609b14bd35428afc",
+  "notes": "The music player works in Android Auto: folders, songs, albums and artists on the car screen, with search, random and repeat. Tap the car in the music player for the steps."
 }
