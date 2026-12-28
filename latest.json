@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "4.5",
-  "file": "Tools-4.5.apk",
-  "size": 102242518,
-  "sha256": "6f7070b268e3f2753294364449cdbbd8510d1e5719d7ae15bcfc90fd88fd8a9d",
-  "notes": "Imports the school holidays from the government or the school, shows the name of the child on the day view, crosses out what is closed, and keeps the chosen day"
+  "versionCode": 37,
+  "versionName": "4.6",
+  "file": "Tools-4.6.apk",
+  "size": 61150238,
+  "sha256": "49deff1e1bd358e13fa6599d0ee650ec8641fcd0afd5b609d1bb7facebe9d8db",
+  "notes": "An event that is for your child now shows in the timetable on your other phones too, and the download is smaller"
 }
