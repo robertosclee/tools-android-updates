@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "file": "Tools-2.1.apk",
-  "size": 77398554,
-  "sha256": "573f2a2ecdccc8e44086dd148f6f07d332e4671e53d4c2653e93441d9502bc09",
-  "notes": "Touw en knopen with animations, Stroom in huis, life hacks with soda, and a Yaris Cross guide."
+  "versionCode": 13,
+  "versionName": "2.2",
+  "file": "Tools-2.2.apk",
+  "size": 77527321,
+  "sha256": "dbef3e7cc6651322e963c4e5df31c3abc8402bd3ae916a56ebf85db5df247dde",
+  "notes": "Heartbeat with camera, chest or sound, and all of IT-Tools offline."
 }
