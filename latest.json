@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "4.12",
-  "file": "Tools-4.12.apk",
-  "size": 61323274,
-  "sha256": "b8d2a1d88bea6b5022651bf9aca7c4b3e17b446ce4937e8a34d61100b116c77d",
-  "notes": "Calendar: a to-do list with parts, and three new views: hours and more, a desk calendar and a paper planner for the week."
+  "versionCode": 44,
+  "versionName": "4.13",
+  "file": "Tools-4.13.apk",
+  "size": 61343530,
+  "sha256": "b8e3c2c85442d5dd9f48f55e876a83800ee80225c42287a622b98db200ccedc4",
+  "notes": "Birthdays: choose which accounts they come from, for the Birthdays tool, its notifications, the calendar and the widget."
 }
