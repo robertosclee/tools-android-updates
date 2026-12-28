@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "4.1",
-  "file": "Tools-4.1.apk",
-  "size": 101963898,
-  "sha256": "d92766ea2233f222f0d0a691bcb377b7b53b266b7248d6b46fe54fe9903e540e",
-  "notes": "Calendar: new events show who made them, Chinese school and sport in the timetable with closed days of their own, switches to hide days until, shifts, school, journal and goals, and eight handwritings."
+  "versionCode": 33,
+  "versionName": "4.2",
+  "file": "Tools-4.2.apk",
+  "size": 102109098,
+  "sha256": "a0edc1149fd83cd3900d84432962eb80f83ee4578ae4393a3e3529e2ef4ca314",
+  "notes": "Calendar: keep shifts, school, notes and goals the same on more phones, through a calendar of an account that you choose for each. The journal always stays on your phone."
 }
