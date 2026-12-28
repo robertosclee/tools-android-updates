@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
-  "file": "Tools-3.7.apk",
-  "size": 100535262,
-  "sha256": "1fa7b3af3f70271dd979347dcf803b0fc8f8f4b158dba39e368899db1b44f05a",
-  "notes": "Calendar: quick notes and a journal for each day, by typing, voice or photo. Goals, an overview, printing a week or month, handwriting, and Dutch."
+  "versionCode": 29,
+  "versionName": "3.8",
+  "file": "Tools-3.8.apk",
+  "size": 100858618,
+  "sha256": "4e72a20f0012bfedd4418ab63b58022a5b42500963e70bbc9de378b4b3ce4af7",
+  "notes": "Calendar: shifts with who covers for whom, school timetables with changes for single days, and sharing a plan to WhatsApp or another app."
 }
