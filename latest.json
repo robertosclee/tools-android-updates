@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "file": "Tools-4.7.apk",
-  "size": 61161346,
-  "sha256": "965048ef2ca6dd8b6426830ff259b750f0b83b8f5c2a2b008b8c9cdb5930f471",
-  "notes": "A sync button at the top of the calendar that shows how far it is, and changes go to your other phones faster"
+  "versionCode": 39,
+  "versionName": "4.8",
+  "file": "Tools-4.8.apk",
+  "size": 61192906,
+  "sha256": "54d7dc14de0738ab95b8c5df9d23a07c2253517c7cd01880ea960f09323ad50a",
+  "notes": "School and shifts each have their own page. Shifts have a week schedule, and a day that you changed can go back to it. The day overview shows only that day."
 }
