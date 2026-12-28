@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "4.8",
-  "file": "Tools-4.8.apk",
-  "size": 61192906,
-  "sha256": "54d7dc14de0738ab95b8c5df9d23a07c2253517c7cd01880ea960f09323ad50a",
-  "notes": "School and shifts each have their own page. Shifts have a week schedule, and a day that you changed can go back to it. The day overview shows only that day."
+  "versionCode": 40,
+  "versionName": "4.9",
+  "file": "Tools-4.9.apk",
+  "size": 61200962,
+  "sha256": "08f09dcadafc8dca4f5f0ece8beab670c750950246fe5aef0a34f6510e6bd4a3",
+  "notes": "Chosen options have a clear background color in every tool. Heartbeat asks before the bright light goes on. Hide tools: hold a block, or use the button at the bottom of the home screen."
 }
