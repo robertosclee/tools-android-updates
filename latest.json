@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "file": "Tools-2.5.apk",
-  "size": 85614191,
-  "sha256": "d3d0ab10c35ed306fe4626e65d11ca56be618ccdf7df7caf3d53fc636d6617a3",
-  "notes": "86 IT tools of our own, built in and offline. The downloaded IT-Tools is gone."
+  "versionCode": 17,
+  "versionName": "2.6",
+  "file": "Tools-2.6.apk",
+  "size": 85879985,
+  "sha256": "0d0e9be80ac27b56d63e0fd1e756abd37538bf896c6857caa48272be5d23f229",
+  "notes": "Speed cameras in the Netherlands: warns with sound and voice, shows the road you are on and your average in a trajectcontrole."
 }
