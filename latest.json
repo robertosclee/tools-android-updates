@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "file": "Tools-2.6.apk",
-  "size": 85879985,
-  "sha256": "0d0e9be80ac27b56d63e0fd1e756abd37538bf896c6857caa48272be5d23f229",
-  "notes": "Speed cameras in the Netherlands: warns with sound and voice, shows the road you are on and your average in a trajectcontrole."
+  "versionCode": 18,
+  "versionName": "2.7",
+  "file": "Tools-2.7.apk",
+  "size": 89699737,
+  "sha256": "aab85990639a57ea3eb36411d93abc51e57ee6cb8881162c88ba4c7d32a75b81",
+  "notes": "Music player for MP3 and FLAC with its own icon and a home screen widget. Smaller buttons on the home screen, 3 in a row."
 }
