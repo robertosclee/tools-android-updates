@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
-  "file": "Tools-3.1.apk",
-  "size": 98197858,
-  "sha256": "d55689ac324c834d96024520ce86396190b1667461f602cb7aedaba89cec6563",
-  "notes": "PDF maker: PageSnap is now a tool. Scan paper to a searchable PDF, open and add PDFs, share photos to it, search in the text and share pages as pictures."
+  "versionCode": 23,
+  "versionName": "3.2",
+  "file": "Tools-3.2.apk",
+  "size": 98306214,
+  "sha256": "a67aec99b030ecd63d18a86846aab77985c0edcb84accf791398cbb9fe0f8e8e",
+  "notes": "Export and import: all settings and data of the tools in one file with your own password, to restore here or on a new phone. You can undo an import."
 }
