@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "file": "Tools-3.2.apk",
-  "size": 98306214,
-  "sha256": "a67aec99b030ecd63d18a86846aab77985c0edcb84accf791398cbb9fe0f8e8e",
-  "notes": "Export and import: all settings and data of the tools in one file with your own password, to restore here or on a new phone. You can undo an import."
+  "versionCode": 24,
+  "versionName": "3.3",
+  "file": "Tools-3.3.apk",
+  "size": 99557601,
+  "sha256": "6ba8a37fd4192b87b8308b95d9f14507a7e002d6c5ce3e3c2a26b46a85b7bace",
+  "notes": "Tools from Phone Sensors: brightness, level, compass with your own places, metal detector, barometer and measuring with the camera. Sound meter, Wi-Fi heatmap, codes and text from photo got more too."
 }
