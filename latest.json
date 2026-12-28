@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "file": "Tools-2.3.apk",
-  "size": 77684632,
-  "sha256": "ee17b0f144a1a80110727544a28608a0c3028b307cce96a9c2064a36b9570268",
-  "notes": "Amsterdam metro: a map with the next departures, live and planned."
+  "versionCode": 15,
+  "versionName": "2.4",
+  "file": "Tools-2.4.apk",
+  "size": 84135845,
+  "sha256": "bdf9bc2d95c3b2eb61ae363b37fd5353452ff2433f0802a375e28b7b9ce4caf2",
+  "notes": "GPS tracker with live map, offline maps, statistics, photos and GPX. Life hacks and the Yaris Cross guide are now in Dutch."
 }
