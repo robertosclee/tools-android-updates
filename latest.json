@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "file": "Tools-3.0.apk",
-  "size": 96783216,
-  "sha256": "afa16171733b52fec91f5cc1d75548b958107435c150106187def78917953781",
-  "notes": "Calendar with list, day, week, month and year views, repeating events, search, birthdays, holidays, weather and a widget"
+  "versionCode": 22,
+  "versionName": "3.1",
+  "file": "Tools-3.1.apk",
+  "size": 98197858,
+  "sha256": "d55689ac324c834d96024520ce86396190b1667461f602cb7aedaba89cec6563",
+  "notes": "PDF maker: PageSnap is now a tool. Scan paper to a searchable PDF, open and add PDFs, share photos to it, search in the text and share pages as pictures."
 }
