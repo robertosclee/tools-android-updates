@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6",
-  "file": "Tools-4.6.apk",
-  "size": 61150238,
-  "sha256": "49deff1e1bd358e13fa6599d0ee650ec8641fcd0afd5b609d1bb7facebe9d8db",
-  "notes": "An event that is for your child now shows in the timetable on your other phones too, and the download is smaller"
+  "versionCode": 38,
+  "versionName": "4.7",
+  "file": "Tools-4.7.apk",
+  "size": 61161346,
+  "sha256": "965048ef2ca6dd8b6426830ff259b750f0b83b8f5c2a2b008b8c9cdb5930f471",
+  "notes": "A sync button at the top of the calendar that shows how far it is, and changes go to your other phones faster"
 }
