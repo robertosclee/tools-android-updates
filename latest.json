@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "file": "Tools-2.7.apk",
-  "size": 89699737,
-  "sha256": "aab85990639a57ea3eb36411d93abc51e57ee6cb8881162c88ba4c7d32a75b81",
-  "notes": "Music player for MP3 and FLAC with its own icon and a home screen widget. Smaller buttons on the home screen, 3 in a row."
+  "versionCode": 19,
+  "versionName": "2.8",
+  "file": "Tools-2.8.apk",
+  "size": 89866325,
+  "sha256": "b82b80aa0ea82ae92c27b5e0f647d215e07bb6a6c72356057b2d123e44af86ed",
+  "notes": "Home screen by category with favorites. Worksheet settings: backgrounds with your own photo, sizes, how amounts look, memory keys and more."
 }
