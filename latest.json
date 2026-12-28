@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "4.11",
-  "file": "Tools-4.11.apk",
-  "size": 61244662,
-  "sha256": "b8b6098bd9753793abf2dc96a3bee8a16c9ad2425e891fe0609b14bd35428afc",
-  "notes": "The music player works in Android Auto: folders, songs, albums and artists on the car screen, with search, random and repeat. Tap the car in the music player for the steps."
+  "versionCode": 43,
+  "versionName": "4.12",
+  "file": "Tools-4.12.apk",
+  "size": 61323274,
+  "sha256": "b8d2a1d88bea6b5022651bf9aca7c4b3e17b446ce4937e8a34d61100b116c77d",
+  "notes": "Calendar: a to-do list with parts, and three new views: hours and more, a desk calendar and a paper planner for the week."
 }
