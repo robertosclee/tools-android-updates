@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "4.2",
-  "file": "Tools-4.2.apk",
-  "size": 102109098,
-  "sha256": "a0edc1149fd83cd3900d84432962eb80f83ee4578ae4393a3e3529e2ef4ca314",
-  "notes": "Calendar: keep shifts, school, notes and goals the same on more phones, through a calendar of an account that you choose for each. The journal always stays on your phone."
+  "versionCode": 34,
+  "versionName": "4.3",
+  "file": "Tools-4.3.apk",
+  "size": 102134126,
+  "sha256": "d65ce44c78b891ee342da7678f0849e1f3e0c73395624f019aeedd2c977fc536",
+  "notes": "Separate encrypted backups for your passwords, your two-factor codes, and the rest, each in its own place and with its own password"
 }
