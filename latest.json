@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "4.4",
-  "file": "Tools-4.4.apk",
-  "size": 102146570,
-  "sha256": "6b1f778927a85d755f42ea3fbfbf51e7082b92d32a4da842aeaa973b90a8e5a5",
-  "notes": "Finds a calendar that you just made in Google Calendar, shows which calendars are on this phone, and turns on the sync of the one you choose"
+  "versionCode": 36,
+  "versionName": "4.5",
+  "file": "Tools-4.5.apk",
+  "size": 102242518,
+  "sha256": "6f7070b268e3f2753294364449cdbbd8510d1e5719d7ae15bcfc90fd88fd8a9d",
+  "notes": "Imports the school holidays from the government or the school, shows the name of the child on the day view, crosses out what is closed, and keeps the chosen day"
 }
