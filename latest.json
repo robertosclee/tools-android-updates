@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "file": "Tools-3.5.apk",
-  "size": 99789053,
-  "sha256": "bcbcf4e25c21a6ce5bb916b9503f19aaec342866d79d92e2782c557e700532f2",
-  "notes": "The calendar has a calm new look: a Today page, a month with dots, an agenda with filters, a quick look at another month, and days until."
+  "versionCode": 27,
+  "versionName": "3.6",
+  "file": "Tools-3.6.apk",
+  "size": 100064770,
+  "sha256": "6b50aa6057504df1590c500747ac8863f57bd528887ae265ac4e9c25b42265d0",
+  "notes": "Calendar: say an event or read it from a photo, see the travel time between events, open places in Waze or Google Maps, drag events to another day, and choose your own notifications."
 }
