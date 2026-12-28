@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "4.9",
-  "file": "Tools-4.9.apk",
-  "size": 61200962,
-  "sha256": "08f09dcadafc8dca4f5f0ece8beab670c750950246fe5aef0a34f6510e6bd4a3",
-  "notes": "Chosen options have a clear background color in every tool. Heartbeat asks before the bright light goes on. Hide tools: hold a block, or use the button at the bottom of the home screen."
+  "versionCode": 41,
+  "versionName": "4.10",
+  "file": "Tools-4.10.apk",
+  "size": 61217938,
+  "sha256": "ba3458fc5b381e6eabdcf4624d7af94fd8da3e6b6287363bbe49bf25738a6fb8",
+  "notes": "Calendar: every tile on Today opens a white card, it opens in Hours, days of the week in Year, sport icons, no Off on days without a shift, and text that Photo2Calendar added can be removed (in the settings)."
 }
