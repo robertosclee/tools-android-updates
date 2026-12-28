@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "file": "Tools-2.4.apk",
-  "size": 84135845,
-  "sha256": "bdf9bc2d95c3b2eb61ae363b37fd5353452ff2433f0802a375e28b7b9ce4caf2",
-  "notes": "GPS tracker with live map, offline maps, statistics, photos and GPX. Life hacks and the Yaris Cross guide are now in Dutch."
+  "versionCode": 16,
+  "versionName": "2.5",
+  "file": "Tools-2.5.apk",
+  "size": 85614191,
+  "sha256": "d3d0ab10c35ed306fe4626e65d11ca56be618ccdf7df7caf3d53fc636d6617a3",
+  "notes": "86 IT tools of our own, built in and offline. The downloaded IT-Tools is gone."
 }
