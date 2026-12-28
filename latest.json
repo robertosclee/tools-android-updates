@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "3.8",
-  "file": "Tools-3.8.apk",
-  "size": 100858618,
-  "sha256": "4e72a20f0012bfedd4418ab63b58022a5b42500963e70bbc9de378b4b3ce4af7",
-  "notes": "Calendar: shifts with who covers for whom, school timetables with changes for single days, and sharing a plan to WhatsApp or another app."
+  "versionCode": 30,
+  "versionName": "3.9",
+  "file": "Tools-3.9.apk",
+  "size": 101168502,
+  "sha256": "da79144a0021df11ee0f0e69378460adca696233265d3f004f9ad7700a4bc774",
+  "notes": "Calendar: a dashboard for any day or week, ten ways to look at a day with a dial and a map, moving between days at the bottom, a new event form with favorites, recent places and guests, search through everything, sunrise and sunset."
 }
