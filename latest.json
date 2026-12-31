@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "4.13",
-  "file": "Tools-4.13.apk",
-  "size": 61343530,
-  "sha256": "b8e3c2c85442d5dd9f48f55e876a83800ee80225c42287a622b98db200ccedc4",
-  "notes": "Birthdays: choose which accounts they come from, for the Birthdays tool, its notifications, the calendar and the widget."
+  "versionCode": 45,
+  "versionName": "4.14",
+  "file": "Tools-4.14.apk",
+  "size": 61530318,
+  "sha256": "32ae35e4b8b7925f1aab91824c23f756d336e8d9be72af0181dfabb0b77b09f2",
+  "notes": "LCARS and HUD themes at the bottom of the home screen. Shortcuts on your phone for each tool. Calendar: smaller tiles, full edit screen with a talk icon, places finish themselves, overview under Calendar. Rain: charts per source, with KNMI. Last backup in passwords and codes. Tap a camera to see it on the map."
 }
