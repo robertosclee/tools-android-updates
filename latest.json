@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "4.15",
-  "file": "Tools-4.15.apk",
-  "size": 61712948,
-  "sha256": "77d51ddb45183c7cf986663b274ad1e6d9c5e8dd44176fa0d8fe0425900decae",
-  "notes": "New tool Gradient wallpaper: make gradients, set them, and let your wallpaper change by itself. Calendar: one line per school day with a pencil to change it, a week strip you can swipe, one + for appointment, journal, task or note, list and overview on one page, and rain today."
+  "versionCode": 47,
+  "versionName": "4.16",
+  "file": "Tools-4.16.apk",
+  "size": 61817460,
+  "sha256": "ed95f8478c1e085d4c2957b84529ea38f75eeb9b8c4223c4dc1d9ef87e85c456",
+  "notes": "LCARS theme: readings at the top, categories at the left, a footer, and tools as buttons, two in a row. HUD theme: tools as glowing symbols without borders, thin text, and one line of readings at the top. At the bottom of the home page you can also pick a round gauge with a dial, or corners."
 }
