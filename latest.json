@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "4.16",
-  "file": "Tools-4.16.apk",
-  "size": 61817460,
-  "sha256": "ed95f8478c1e085d4c2957b84529ea38f75eeb9b8c4223c4dc1d9ef87e85c456",
-  "notes": "LCARS theme: readings at the top, categories at the left, a footer, and tools as buttons, two in a row. HUD theme: tools as glowing symbols without borders, thin text, and one line of readings at the top. At the bottom of the home page you can also pick a round gauge with a dial, or corners."
+  "versionCode": 48,
+  "versionName": "4.17",
+  "file": "Tools-4.17.apk",
+  "size": 61899896,
+  "sha256": "a1008923a02aea145234686f84998c9ad61c78fc97af67055d9227c1911d8a7c",
+  "notes": "Wallpaper tool: 22 ready-made styles and Surprise me, 14 shapes, 18 palettes and 10 effects. The wallpaper fills the screen while you make it, with undo and redo. Apply asks for the home screen, lock screen or both, and saving to the gallery is its own button."
 }
