@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "4.18",
-  "file": "Tools-4.18.apk",
-  "size": 69360975,
-  "sha256": "a1a1dbe169d4a82dda39b19316c7d253609c3dffb8c9915873b06aa4df9a96f2",
-  "notes": "New tool Group photo: take a few photos or choose photos you have, pick the best face of everyone, and get one photo in which everyone looks at the camera."
+  "versionCode": 50,
+  "versionName": "4.19",
+  "file": "Tools-4.19.apk",
+  "size": 69765552,
+  "sha256": "713f6385e974defcba7c5fa14be87ac0cd5651382138667275027ea42fff95da",
+  "notes": "New tool Double events: finds what is in your calendars more than once, you confirm and choose which one stays, change the text, and can put it back. Calendar: one line for a normal weekend, your own icons, a filter for school and shifts, a compact week, and font, size and spacing."
 }
