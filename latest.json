@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "4.19",
-  "file": "Tools-4.19.apk",
-  "size": 69765552,
-  "sha256": "713f6385e974defcba7c5fa14be87ac0cd5651382138667275027ea42fff95da",
-  "notes": "New tool Double events: finds what is in your calendars more than once, you confirm and choose which one stays, change the text, and can put it back. Calendar: one line for a normal weekend, your own icons, a filter for school and shifts, a compact week, and font, size and spacing."
+  "versionCode": 51,
+  "versionName": "4.20",
+  "file": "Tools-4.20.apk",
+  "size": 69773540,
+  "sha256": "82d63346117f337d0c2e13c2091521bf90410248add5040858aad39fcc7f6106",
+  "notes": "Calendar: remove what is different on a school day or a shift, so the normal schedule is back. Double events: the text of Photo2Calendar is cleaned first, before events are compared."
 }
