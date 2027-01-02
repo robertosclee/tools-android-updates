@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "4.17",
-  "file": "Tools-4.17.apk",
-  "size": 61899896,
-  "sha256": "a1008923a02aea145234686f84998c9ad61c78fc97af67055d9227c1911d8a7c",
-  "notes": "Wallpaper tool: 22 ready-made styles and Surprise me, 14 shapes, 18 palettes and 10 effects. The wallpaper fills the screen while you make it, with undo and redo. Apply asks for the home screen, lock screen or both, and saving to the gallery is its own button."
+  "versionCode": 49,
+  "versionName": "4.18",
+  "file": "Tools-4.18.apk",
+  "size": 69360975,
+  "sha256": "a1a1dbe169d4a82dda39b19316c7d253609c3dffb8c9915873b06aa4df9a96f2",
+  "notes": "New tool Group photo: take a few photos or choose photos you have, pick the best face of everyone, and get one photo in which everyone looks at the camera."
 }
