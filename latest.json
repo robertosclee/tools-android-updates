@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "4.14",
-  "file": "Tools-4.14.apk",
-  "size": 61530318,
-  "sha256": "32ae35e4b8b7925f1aab91824c23f756d336e8d9be72af0181dfabb0b77b09f2",
-  "notes": "LCARS and HUD themes at the bottom of the home screen. Shortcuts on your phone for each tool. Calendar: smaller tiles, full edit screen with a talk icon, places finish themselves, overview under Calendar. Rain: charts per source, with KNMI. Last backup in passwords and codes. Tap a camera to see it on the map."
+  "versionCode": 46,
+  "versionName": "4.15",
+  "file": "Tools-4.15.apk",
+  "size": 61712948,
+  "sha256": "77d51ddb45183c7cf986663b274ad1e6d9c5e8dd44176fa0d8fe0425900decae",
+  "notes": "New tool Gradient wallpaper: make gradients, set them, and let your wallpaper change by itself. Calendar: one line per school day with a pencil to change it, a week strip you can swipe, one + for appointment, journal, task or note, list and overview on one page, and rain today."
 }
